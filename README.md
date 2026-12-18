@@ -91,8 +91,8 @@ Pick-fashion/
 1. **Browse Products**: Customers browse the product catalog
 2. **Quick Order**: Click "Buy Now" on any product
 3. **Phone Collection**: Simple phone number collection popup
-4. **Telegram Confirmation**: Instant order confirmation via Telegram
-5. **Order Management**: Track orders and communicate through the bot
+4. **Telegram Confirmation**: Instant order confirmation via Telegram bot
+5. **Order Management**: Track orders and communicate with the seller through the bot
 
 ## 🔧 Environment Variables
 

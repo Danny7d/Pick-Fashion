@@ -23,8 +23,8 @@ A modern e-commerce platform for Ethiopian fashion, featuring Telegram bot integ
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
-   cd Pick-fashion
+   git clone https://github.com/Danny7d/Pick-Fashion.git
+   cd Pick-Fashion
    ```
 
 2. **Install dependencies**
